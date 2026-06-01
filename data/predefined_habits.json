@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Drink Water",
+        "description": "Drink enough water every day",
+        "periodicity": "daily"
+    },
+    {
+        "name": "Exercise",
+        "description": "Do at least 30 minutes of exercise",
+        "periodicity": "daily"
+    },
+    {
+        "name": "Read",
+        "description": "Read 20 pages of a book",
+        "periodicity": "daily"
+    },
+    {
+        "name": "Clean Room",
+        "description": "Tidy and clean the room once a week",
+        "periodicity": "weekly"
+    },
+    {
+        "name": "Plan Week",
+        "description": "Review and plan the upcoming week",
+        "periodicity": "weekly"
+    }
+]
